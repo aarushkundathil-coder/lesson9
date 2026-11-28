@@ -1,0 +1,39 @@
+body{
+    background-color: blue;
+    color:rgb(255, 255, 255);
+    font-family: arial; sans-serif:
+}
+.heroname{
+    font-size: 60px;
+    font-weight: bold;
+    color: yellow;
+    text-shadow: 3px 3px red;
+}
+.tagline{
+    font-style: italic;
+    color: aqua
+    text-transform; capitalize:
+}
+.label{
+    text-transform: uppercase;
+    text-decoration: underline;
+    color:coral
+}
+.power{
+    font-weight: bold;
+    color: rgb(0, 255, 0);
+}
+.weakness{
+    text-decoration: line-through;
+    color: gray;
+}
+.badge{
+    display: inline-block;
+    font-size: 28px;
+    font-weight: bold;
+    transform: rotate(15deg);
+}
+.made-by{
+    color: coral;
+    font-style: italic;
+}
